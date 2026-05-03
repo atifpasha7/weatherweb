@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Weatherly - Weather App</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+}
+
+.header p {
+  opacity: 0.9;
+}
+
+/* Search Box */
+.search {
+  display: flex;
+  margin: 20px 0;
+  justify-content: center;
+}
+
+.search input {
+  width: 70%;
+  padding: 12px;
+  border: none;
+  border-radius: 25px 0 0 25px;
+  outline: none;
+}
+
+.search button {
+  padding: 10px 20px;
+  border: none;
+  background: #fff;
+  color: #333;
+  border-radius: 0 25px 25px 0;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Weather Card */
+.weather-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.temp {
+  font-size: 4rem;
+  font-weight: bold;
+}
+
+.condition {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.location {
+  opacity: 0.9;
+}
+
+/* Forecast */
+.forecast {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.day {
+  flex: 1;
+  min-width: 100px;
+  background: rgba(255,255,255,0.12);
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.day h4 {
+  margin-bottom: 8px;
+}
+
+.icon {
+  font-size: 1.8rem;
+  margin: 5px 0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="header">
+    <h1>Weatherly 🌤️</h1>
+    <p>Your simple modern weather dashboard</p>
+  </div>
+
+  <div class="search">
+    <input type="text" placeholder="Search city (UI only)">
+    <button>Search</button>
+  </div>
+
+  <div class="weather-card">
+    <div class="location">Karachi, Pakistan</div>
+    <div class="temp">32°C</div>
+    <div class="condition">Sunny</div>
+    <p>Feels like 35°C • Humidity 60%</p>
+
+    <div class="forecast">
+      <div class="day">
+        <h4>Mon</h4>
+        <div class="icon">☀️</div>
+        <p>33°C</p>
+      </div>
+
+      <div class="day">
+        <h4>Tue</h4>
+        <div class="icon">⛅</div>
+        <p>31°C</p>
+      </div>
+
+      <div class="day">
+        <h4>Wed</h4>
+        <div class="icon">🌧️</div>
+        <p>28°C</p>
+      </div>
+
+      <div class="day">
+        <h4>Thu</h4>
+        <div class="icon">⛈️</div>
+        <p>27°C</p>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
